@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    line-height: 1.6;
+    color: lab(66.19% -28.94 50.48);
+    background-color: rgb(236, 220, 175);
+}
+header {
+    padding: 15px 0;
+    background: rgb(167, 46, 46);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.navbar {
+    width: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    color: #502a16;
+    font-size: 26px;
+}
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+.nav-links li {
+    margin-left: 20px;
+}
+.nav-links a {
+    color: #97b633;
+    text-decoration: none;
+}
+.nav-links a:hover {
+    color: lab(79.66% -21.03 58.93);
+}

@@ -1,0 +1,10 @@
+body {
+    color: rgb(65, 109, 170);
+    background-color: rgb(255, 254, 218);
+    grid-template-columns: 200px 200px;
+}
+img {
+    width: 200px;
+    height: auto;
+    display: grid;
+}

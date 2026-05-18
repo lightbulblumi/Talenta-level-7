@@ -1,0 +1,13 @@
+ 1. Buat index.html untuk navigasi 
+ [Home - About Me - About My School]
+ 2. Buat CSS
+ [Warna background hijau, Warna teks putih, Formatnya seperti menu]
+
+ -----
+ 1. Buat struktur html
+ 2. Sambungkan ke style.CSS
+ 3. Buat elemen header
+ 4. Buat kelas gallery
+ 5. Buat image source di gallery
+ [ https://dummyimage.com/600x400/000/fff ]
+ 6. Buat elemen footer "Dibuat oleh Sunda"

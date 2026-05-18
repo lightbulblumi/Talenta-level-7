@@ -1,0 +1,15 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    line-height: 1.6;
+    color: rgb(141, 180, 64);
+    background-color: rgb(236, 220, 175);
+}
+header {
+    padding: 15px 0;
+    background-color: rgb(135, 45, 45);
+}
